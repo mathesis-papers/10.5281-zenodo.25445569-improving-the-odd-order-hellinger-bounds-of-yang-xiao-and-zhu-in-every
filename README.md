@@ -5,13 +5,15 @@
 We answer the optimality question of Yang, Xiao and Zhu (arXiv:2611.17288v1, Sec. V.A, p. 12, after Eq. (65)) in the negative for every d ≥ 2 and k > 2 by adding an angular term to their polynomial and retaining a quartic term in the Hellinger distance. For pure states measured by any exact projective design of strength at least 2k − 1, the coefficient of infidelity increases by more than 1/72. For qubits it increases from 1/3 to 23/60. In every dimension, strength four already improves the sharp third-order guarantee.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25445570](https://doi.org/10.5281/zenodo.25445570)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25445569](https://doi.org/10.5281/zenodo.25445569)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [yang-xiao-zhu-2026-qubit-hellinger](https://mathesis-omega-research.apps.chrono-ai.fun/papers/yang-xiao-zhu-2026-qubit-hellinger?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Improving the odd-order Hellinger bounds of Yang, Xiao and Zhu in every dimension. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/yang-xiao-zhu-2026-qubit-hellinger?version=1
+Haobo Ma, Wenlin Zhang (2026). Improving the odd-order Hellinger bounds of Yang, Xiao and Zhu in every dimension. Mathesis, version 1. https://doi.org/10.5281/zenodo.25445570
 
 ## Statement progress
 
