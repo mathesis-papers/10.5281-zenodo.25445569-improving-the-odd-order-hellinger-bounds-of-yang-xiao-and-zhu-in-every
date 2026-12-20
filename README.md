@@ -1,21 +1,30 @@
-# Mathesis paper template
+# Improving the odd-order Hellinger bounds of Yang, Xiao and Zhu in every dimension
 
-One repository for one exact Mathesis paper version. This template has no selected paper or public books. The pinned upstream examples remain in `books/` for local reference and are hidden from every publication command.
+**Authors:** Haobo Ma, Wenlin Zhang
 
-Authors can start from the [Mathesis LaTeX manuscript template](docs/layer-mathesis/MANUSCRIPT.md) for papers and short notes. Our own short notes use it as their default reference; sections and length follow the mathematical argument.
+We answer the optimality question of Yang, Xiao and Zhu (arXiv:2611.17288v1, Sec. V.A, p. 12, after Eq. (65)) in the negative for every d ≥ 2 and k > 2 by adding an angular term to their polynomial and retaining a quartic term in the Hellinger distance. For pure states measured by any exact projective design of strength at least 2k − 1, the coefficient of infidelity increases by more than 1/72. For qubits it increases from 1/3 to 23/60. In every dimension, strength four already improves the sharp third-order guarantee.
 
-Start an executable Lean workspace with pinned Mathlib and trusted proof CI:
+- PDF: [frozen public file](paper.pdf)
+- License: CC-BY-4.0
+- Version: 1
+- Mathesis record: [yang-xiao-zhu-2026-qubit-hellinger](https://mathesis-omega-research.apps.chrono-ai.fun/papers/yang-xiao-zhu-2026-qubit-hellinger?version=1)
 
-```sh
-bash docs/layer-mathesis/mathesis harness-setup --repository OWNER/PAPER --branch main
-```
+## How to cite
 
-[Runnable harness, exact source admission and tests](docs/layer-mathesis/HARNESS.md) ·
-[Contribute a proof with your editor or AI · 提交证明](docs/layer-mathesis/CONTRIBUTE.md).
-One main theorem is optional; a paper may have multiple targets. Trureturing is
-an optional pinned profile. The included Lean demo is a non-credit engineering
-test, separate from the research registry.
+Haobo Ma, Wenlin Zhang (2026). Improving the odd-order Hellinger bounds of Yang, Xiao and Zhu in every dimension. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/yang-xiao-zhu-2026-qubit-hellinger?version=1
 
-The upstream books template supplies the machinery; the Mathesis layer supplies the publisher adapter and the [enforced four-zone layout](docs/layer-mathesis/LAYOUT.md).
+## Statement progress
 
-Use [the publisher pipeline](docs/layer-mathesis/PIPELINE.md) to import a public projection with `bash docs/layer-mathesis/mathesis fill`. It creates the paper record, one bilingual content skeleton and a generated paper README. Upgrade with `tbook template update`; keep preparation run records outside the repository.
+| Statement | Formalization status | Source | Verification basis |
+|---|---|---|---|
+| Theorem (s1) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuantumBounds/Designs/YangQubitHellinger/QubitHellinger.lean) | No public receipt |
+| Proposition (s2) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuantumBounds/Designs/YangQubitHellinger/QubitHellinger.lean) | No public receipt |
+| Corollary (s3) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuantumBounds/Designs/YangQubitHellinger/QubitHellinger.lean) | No public receipt |
+| Corollary (s4) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuantumBounds/Designs/YangQubitHellinger/QubitHellinger.lean) | No public receipt |
+| Corollary (s5) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuantumBounds/Designs/YangQubitHellinger/QubitHellinger.lean) | No public receipt |
+
+## Prove a result from this paper
+
+For a ready paper-owned target, read its statement, mathematical value and source in `lean/targets.json`, then the exact proposition in `lean/targets/TARGET_ID/Target.lean`. In GitHub's browser editor, edit `lean/proofs/TARGET_ID/Solution.lean` and optional helpers under `lean/proofs/TARGET_ID/Modules/`, then open one target per pull request. Read the **Mathesis paper proof** check on that revision. This route needs no local Rust or Lean build, NyxID API token or shared-request registration. See [CONTRIBUTING.md](CONTRIBUTING.md) for the proof declaration, optional local setup and other contribution routes.
+
+Mathesis aggregates paper targets and existing shared requests in one task pool and leaderboard, preserving original proof evidence and existing credit eligibility. Original paper authors and proof contributors remain separate; `formalization/nodes.json` retains the projected statement evidence and attribution. If this repository has no ready paper-owned target, follow the target's linked action in the Mathesis task pool.

@@ -1,0 +1,204 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:yang-xiao-zhu-2026-qubit-hellinger:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuantumBounds/Designs/YangQubitHellinger/QubitHellinger.lean"
+      },
+      "lineage": "collected:yang-xiao-zhu-2026-qubit-hellinger:s1",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "yang-xiao-zhu-2026-qubit-hellinger",
+      "scope": "in_scope",
+      "statement": "For $k\\ge3$ and $t\\ge2k-1$, every such design satisfies\n\\[\n H^2\\ge \\epsilon\\big[b_{d,k}+A_d(1-\\epsilon)+B_d\\epsilon\\big],\n \\qquad\n A_d=\\frac{2(d+3)(d+4)}{75(d+1)(d+2)},\\quad\n B_d=\\frac{(d+4)^3}{72(d+1)(d+2)(d+3)}.\n\\]\nIn particular $\\kappa\\ge b_{d,k}+B_d>b_{d,k}+1/72$.\nFor $d=2$ this gives $\\kappa\\ge23/60$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Improving the odd-order Hellinger bounds of Yang, Xiao and Zhu in every dimension",
+      "toolchain": null,
+      "version": 1,
+      "work": "yang-xiao-zhu-2026-qubit-hellinger"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:yang-xiao-zhu-2026-qubit-hellinger:1:s2",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuantumBounds/Designs/YangQubitHellinger/QubitHellinger.lean"
+      },
+      "lineage": "collected:yang-xiao-zhu-2026-qubit-hellinger:s2",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "yang-xiao-zhu-2026-qubit-hellinger",
+      "scope": "in_scope",
+      "statement": "Let $t\\ge4$, $c=(d+2)/4$ and $m_j=(2)_j/(d)_j$. Then\n\\[\n H^2\\ge\\epsilon\\left[b_{d,2}\n +\\frac{d c^2 m_4}{60}(1-\\epsilon)+\\frac{d m_4}{320}\\epsilon\\right].\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Improving the odd-order Hellinger bounds of Yang, Xiao and Zhu in every dimension",
+      "toolchain": null,
+      "version": 1,
+      "work": "yang-xiao-zhu-2026-qubit-hellinger"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:yang-xiao-zhu-2026-qubit-hellinger:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuantumBounds/Designs/YangQubitHellinger/QubitHellinger.lean"
+      },
+      "lineage": "collected:yang-xiao-zhu-2026-qubit-hellinger:s3",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "yang-xiao-zhu-2026-qubit-hellinger",
+      "scope": "in_scope",
+      "statement": "For each $d\\ge2$, four is the least strength guaranteeing a uniform gain\nover $b_{d,2}=(d+2)/[4(d+1)]$. At strength four the gain is at least\n$3/[8(d+1)(d+2)(d+3)]$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Improving the odd-order Hellinger bounds of Yang, Xiao and Zhu in every dimension",
+      "toolchain": null,
+      "version": 1,
+      "work": "yang-xiao-zhu-2026-qubit-hellinger"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:yang-xiao-zhu-2026-qubit-hellinger:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuantumBounds/Designs/YangQubitHellinger/QubitHellinger.lean"
+      },
+      "lineage": "collected:yang-xiao-zhu-2026-qubit-hellinger:s4",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "yang-xiao-zhu-2026-qubit-hellinger",
+      "scope": "in_scope",
+      "statement": "For $d=2$ and $t\\ge4$, all pure-state pairs satisfy\n\\[\n H^2\\ge \\frac{\\epsilon(176-13\\epsilon)}{480}\n \\ge \\frac{163}{480}\\epsilon\n =\\left(\\frac13+\\frac1{160}\\right)\\epsilon .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Improving the odd-order Hellinger bounds of Yang, Xiao and Zhu in every dimension",
+      "toolchain": null,
+      "version": 1,
+      "work": "yang-xiao-zhu-2026-qubit-hellinger"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:yang-xiao-zhu-2026-qubit-hellinger:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuantumBounds/Designs/YangQubitHellinger/QubitHellinger.lean"
+      },
+      "lineage": "collected:yang-xiao-zhu-2026-qubit-hellinger:s5",
+      "macros": {
+        "\\E": "\\mathbb E",
+        "\\tr": "\\operatorname{tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "yang-xiao-zhu-2026-qubit-hellinger",
+      "scope": "in_scope",
+      "statement": "If $d=2$, $t\\ge4$ and $\\epsilon=1$, then\n$H^2\\ge(10/9)(1-\\sqrt{2/5})$. Equality is possible at strengths four and five.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Improving the odd-order Hellinger bounds of Yang, Xiao and Zhu in every dimension",
+      "toolchain": null,
+      "version": 1,
+      "work": "yang-xiao-zhu-2026-qubit-hellinger"
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Improving the odd-order Hellinger bounds of Yang, Xiao and Zhu in every dimension},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Complex projective designs; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\E}{\mathbb E}
+\DeclareMathOperator{\tr}{tr}
+
+\title{Improving the odd-order Hellinger bounds of\\ Yang, Xiao and Zhu in every dimension}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer the optimality question of Yang, Xiao and Zhu (arXiv:2611.17288v1,
+Sec.~V.A, p.~12, after Eq.~(65)) in the negative for every $d\ge2$ and $k>2$
+by adding an angular term to their polynomial and retaining a quartic term
+in the Hellinger distance.
+For pure states measured by any exact projective design of strength at least
+$2k-1$, the coefficient of infidelity increases by more than $1/72$.
+For qubits it increases from $1/3$ to $23/60$. In every dimension,
+strength four already improves the sharp third-order guarantee.
+\end{abstract}
+
+\section{The separation coefficient}
+How well can a fixed measurement distinguish two pure states?
+Yang, Xiao and Zhu write ``For $k>2$, the optimality of this bound remains
+open'' \cite[p.~12, after (65)]{yxz}. Their radial polynomial gives the
+same guarantee at every separation. We improve it by using the direction
+of the sum of the two states for nearby pairs and a fourth power of the
+probability difference for distant pairs. Together the two gains answer
+the improvement question in \cite[Sec.~VI, p.~15]{yxz}.
+
+Use the conventions of \cite[Eqs.~(1), (2), (50), (56)]{yxz}. A complex
+projective $t$-design in $\mathbb C^d$ is a finite family of rank-one orthogonal
+projectors $\phi_i$ with weights $\pi_i>0$ summing to one such that
+\[
+ \sum_i\pi_i\phi_i^{\otimes j}=\E_{\rm Haar}\phi^{\otimes j}
+ \qquad (1\le j\le t),
+\]
+where Haar denotes the unitarily invariant probability law on pure states.
+Thus products of at most $t$ linear functions of $\phi$ have their Haar
+averages. The effects $d\pi_i\phi_i$ sum to the identity by the first moment.
+For pure states $\rho,\sigma$ put
+\[
+ p_\rho(i)=d\pi_i\tr(\rho\phi_i),\quad
+ \epsilon=1-\tr(\rho\sigma),\quad
+ H^2=\sum_i\big(\sqrt{p_\rho(i)}-\sqrt{p_\sigma(i)}\big)^2.
+\]
+The separation coefficient $\kappa$ is the infimum of $H^2/\epsilon$
+over distinct pairs. For integers $d,k\ge2$ and $t\ge2k-1$,
+Proposition~13 of \cite{yxz} gives $\kappa\ge b_{d,k}$, where
+\[
+ b_{d,k}=\frac13\left(1-\frac{(d-2)_{k-1}}
+ {\binom{k+2}{3}(d+1)_{k-1}}\right),
+ \qquad (a)_j=\prod_{\ell=0}^{j-1}(a+\ell).
+\]
+
+\begin{theorem}\label{main}
+For $k\ge3$ and $t\ge2k-1$, every such design satisfies
+\[
+ H^2\ge \epsilon\big[b_{d,k}+A_d(1-\epsilon)+B_d\epsilon\big],
+ \qquad
+ A_d=\frac{2(d+3)(d+4)}{75(d+1)(d+2)},\quad
+ B_d=\frac{(d+4)^3}{72(d+1)(d+2)(d+3)}.
+\]
+In particular $\kappa\ge b_{d,k}+B_d>b_{d,k}+1/72$.
+For $d=2$ this gives $\kappa\ge23/60$.
+\end{theorem}
+
+\section{Two contributions to the gain}
+Assume $\rho\ne\sigma$, since equal states give zero on both sides.
+Let $P$ project onto the two-dimensional span of their ranges. With
+$\phi$ sampled according to $\pi$, set
+\[
+ s=\tr(P\phi),\quad x=\tr((\rho-\sigma)\phi),\quad
+ y=\tr((\rho+\sigma)\phi),\quad z=y-s .
+\]
+The two probabilities at outcome $i$ are $d\pi_i(y\pm x)/2$, so $|x|\le y$.
+Write $\E$ for the design average. We have
+\begin{equation}\label{scalar}
+ H^2=d\,\E\big[y-\sqrt{y^2-x^2}\big]
+ \ \ge\ \frac d2\,\E\left[\frac{x^2}{y}+\frac{x^4}{4y^3}\right].
+\end{equation}
+Ratios are zero where $y=0$, since then $x=0$. Else put
+$r=\sqrt{1-x^2/y^2}$. Subtracting $(1-r^2)+(1-r^2)^2/4$ from $2(1-r)$
+gives $(1-r)^3(3+r)/4\ge0$.
+
+\paragraph{Angular moments.}
+Under Haar measure, $s=1$ for $d=2$ and $s$ has law
+$\mathrm{Beta}(2,d-2)$ otherwise. Indeed, in a normalized complex Gaussian
+vector the squared lengths in the two orthogonal subspaces before
+normalization are independent gamma variables of shapes $2,d-2$ and unit
+scale when $d>2$. The direction in the plane is independent of both
+lengths \cite[Eq.~(F29)]{yxz}. Thus
+\[
+ m_j=\E_{\rm Haar}s^j=(2)_j/(d)_j .
+\]
+On the plane, $\rho-\sigma$ and $\rho+\sigma-P$ are traceless and
+orthogonal for the trace inner product. The traces of their squares are $2\epsilon$ and $2(1-\epsilon)$, respectively,
+by expanding and using $\rho^2=\rho$, $\sigma^2=\sigma$.
+Writing a traceless Hermitian matrix as a real linear combination of
+Pauli matrices identifies half the trace inner product with the dot
+product. The pure state in the plane has a uniform unit Bloch vector by
+rotation invariance. Consequently, under Haar measure,
+\[
+ x=s\sqrt{\epsilon}\,U,\qquad z=s\sqrt{1-\epsilon}\,V ,
+\]
+where $U,V$ are coordinates along orthogonal axes of a uniform point of
+the two-sphere, independent of $s$. When $\epsilon=1$ any second axis
+works. The coordinate $U$ is uniform on $[-1,1]$ by the spherical area
+element. Thus $\E_{\rm Haar} U^2=1/3$, $\E_{\rm Haar} U^4=1/5$ and
+$\E_{\rm Haar} U^2V^2=(1/3-1/5)/2=1/15$ by symmetry. Odd powers of $V$ average
+to zero against functions of $U$. These distributional facts apply to
+the Haar integrals used below. The design identities transfer polynomial
+averages only.
+
+\paragraph{The radial polynomial.}
+Follow \cite[Appendix~F.3, pp.~49--50]{yxz} and let $\mu$ be the Haar law
+of $s$ reweighted by $s/m_1$. Choose the polynomial $g$ of degree at most
+$k-1$ with $g(0)=0$ that minimizes $\E_\mu(1-g)^2$.
+For $d=2$ take $g(s)=s$. For $d>2$ the law is $\mathrm{Beta}(3,d-2)$,
+and the minimizer is the orthogonal projection of $1$ onto the indicated
+subspace. In either case
+\begin{equation}\label{proj}
+ \E_\mu g=\E_\mu g^2=3b_{d,k},\qquad
+ \E_\mu[(1-g)s^2]=0 .
+\end{equation}
+Indeed, $g$ and $s^2$ belong to the subspace since $k\ge3$. For the value
+when $d>2$, the least squared norm of a polynomial $1-g$ taking value
+one at zero is $1/K(0,0)$ by Cauchy--Schwarz, with equality for
+$K(\cdot,0)/K(0,0)$. Here $K$ is the reproducing kernel through degree
+$k-1$ in $L^2(\mu)$. Lemma~26 of \cite[p.~49, Eq.~(F25)]{yxz} gives
+$K(0,0)=\binom{k+2}{3}(d+1)_{k-1}/(d-2)_{k-1}$.
+
+\newpage
+\begin{proof}[Proof of Theorem~\ref{main}]
+Put $h(s)=g(s)/s$, extended polynomially at zero. Completing a square gives
+\[
+ \frac{x^2}y\ge x^2(2f-yf^2),\qquad f=h(s)-a z ,
+\]
+for every real $a$, including the zero convention in \eqref{scalar}.
+The right side has degree at most $3+2(k-2)=2k-1$. At $a=0$ its mean,
+multiplied by $d/2$, is
+\[
+ \frac{d\epsilon}{6}\E_{\rm Haar}[2s^2h-s^3h^2]
+ =\frac{\epsilon}{3}\E_\mu[2g-g^2]=\epsilon b_{d,k}.
+\]
+The change in the mean before multiplication by $d/2$ is
+\[
+ 2a\,\E[x^2z(yh-1)]-a^2\E[x^2yz^2]
+ =\frac{\epsilon(1-\epsilon)}{15}
+ \left(2a\,\E_{\rm Haar}[s^4h]-a^2m_5\right).
+\]
+Indeed, substituting $y=s+z$ leaves only the even powers of $z$ after
+integration. By \eqref{proj}, $\E_{\rm Haar}[s^4h]=\E_{\rm Haar}[s^3g]=m_3$.
+Choosing $a=m_3/m_5$ gives the gain
+$\epsilon(1-\epsilon)d m_3^2/(30m_5)=\epsilon(1-\epsilon)A_d$.
+
+For the quartic term, average $y^{-3}$ with weights proportional to
+$\pi_i x_i^4$, where $x_i$ denotes $x$ at $\phi_i$. These weights exclude
+$y=0$. Since $t\ge5$, the angular moments give
+$\E x^4=\epsilon^2m_4/5$ and $\E[x^4y]=\epsilon^2m_5/5$.
+Convexity on the positive axis yields
+\[
+ \frac d8\E\frac{x^4}{y^3}
+ \ge\frac d8\frac{(\E x^4)^4}{(\E[x^4y])^3}
+ =\frac{d\,m_4^4}{40m_5^3}\epsilon^2=B_d\epsilon^2 .
+\]
+Adding the two estimates proves the bound. Finally,
+$A_d/B_d=48(d+3)^2/[25(d+4)^2]\ge4/3$,
+$B_d>1/72$ and $B_2=1/20$.
+\end{proof}
+
+\section{The fourth moment}
+The fifth moment entered both gains. To improve the third-order bound
+we can instead keep the remainder from the constant test function.
+
+\begin{proposition}\label{four}
+Let $t\ge4$, $c=(d+2)/4$ and $m_j=(2)_j/(d)_j$. Then
+\[
+ H^2\ge\epsilon\left[b_{d,2}
+ +\frac{d c^2 m_4}{60}(1-\epsilon)+\frac{d m_4}{320}\epsilon\right].
+\]
+\end{proposition}
+\begin{proof}
+For distinct states, $y\le2$. At $y>0$ we have
+\[
+ \frac1y=2c-c^2 y+\frac{(1-cy)^2}y
+ \ge 2c-c^2 y+\tfrac12(1-cy)^2,\qquad
+ \frac1{4y^3}\ge\frac1{32}.
+\]
+These bounds apply in \eqref{scalar} also at $y=0$ after multiplication
+by the respective powers of $x$. As $c=m_2/m_3$,
+\[
+ \frac d2\E[x^2(2c-c^2y)]
+ =\frac{d\epsilon}6(2cm_2-c^2m_3)=\epsilon b_{d,2}.
+\]
+In $\E[x^2(1-cs-cz)^2]$ the cross term vanishes by the Haar symmetry in
+$V$. Dropping $\E[x^2(1-cs)^2]$ leaves
+$c^2\E[x^2z^2]=c^2\epsilon(1-\epsilon)m_4/15$.
+Finally $\E x^4=\epsilon^2m_4/5$. All these polynomials have degree at
+most four. Substitution proves the result, also immediate for equal states.
+\end{proof}
+
+\newpage
+\begin{corollary}\label{threshold}
+For each $d\ge2$, four is the least strength guaranteeing a uniform gain
+over $b_{d,2}=(d+2)/[4(d+1)]$. At strength four the gain is at least
+$3/[8(d+1)(d+2)(d+3)]$.
+\end{corollary}
+\begin{proof}
+Since $c\ge1$, the smaller correction coefficient is $dm_4/320$.
+The finite extremizer of \cite[Prop.~12, (62)]{yxz} attains $b_{d,2}$
+at strength three and satisfies the lower moment conditions as well.
+\end{proof}
+
+\begin{corollary}\label{qubit}
+For $d=2$ and $t\ge4$, all pure-state pairs satisfy
+\[
+ H^2\ge \frac{\epsilon(176-13\epsilon)}{480}
+ \ge \frac{163}{480}\epsilon
+ =\left(\frac13+\frac1{160}\right)\epsilon .
+\]
+\end{corollary}
+\begin{proof}
+In Proposition~\ref{four}, $c=m_4=1$. The coefficient is
+$1/3+(1-\epsilon)/30+\epsilon/160$, minimized at $\epsilon=1$.
+\end{proof}
+
+\section{Orthogonal qubit pairs}
+For orthogonal pairs the sum of the states is fixed. This reduces the
+problem to one spherical coordinate. The following bound also follows
+from the weighted spherical quadrature theorem of Borodachov et al.\
+\cite[Thm.~5.2, (12)]{bor} applied after antipodal symmetrization.
+We give the direct moment argument.
+
+\begin{corollary}\label{sharp}
+If $d=2$, $t\ge4$ and $\epsilon=1$, then
+$H^2\ge(10/9)(1-\sqrt{2/5})$. Equality is possible at strengths four and five.
+\end{corollary}
+\begin{proof}
+Here $y=1$. With $T=x^2$ we have $\E T=1/3$ and $\E T^2=1/5$.
+The function $F(u)=2/(1+\sqrt{1-u})$ is convex on $[0,1]$ by composition
+of the decreasing convex reciprocal with a positive concave function.
+Jensen's inequality with weights $3\pi_i T_i$ gives
+\[
+ H^2=\E[T F(T)]\ge \tfrac13 F(3/5)=\tfrac{10}9(1-\sqrt{2/5}).
+\]
+On the Bloch sphere place regular hexagons on the latitudes
+$x=0,\pm\sqrt{3/5}$ with total weights $4/9,5/18,5/18$ respectively,
+uniform within each hexagon. They average angular Fourier modes of
+orders one through five to zero. Hence a monomial of degree at most five
+has its circle average, a polynomial in $x$ of at most that degree
+(the surviving transverse powers give factors of $1-x^2$).
+The latitude rule matches the uniform moments through five by symmetry
+and the two even moments above. Since the projector is affine in its Bloch
+vector, this is an exact projective five-design. Every nonzero $T$ equals
+$3/5$, giving equality.
+\end{proof}
+
+This restricted minimum leaves the optimal global coefficients undetermined.
+The complete multiqubit stabilizer measurement discussed after (65)
+in \cite{yxz} is a separate third-order case. Local Fisher guarantees
+\cite[p.~1]{ll}, including Senge's fourth-order qubit result
+\cite[Sec.~10.30.44, p.~102]{senge}, concern infinitesimal separation.
+The general conversion in \cite[(60)]{yxz} squares the Fisher floor
+for the global lower bound.
+
+\newpage
+\section{Formal scope}
+\raggedright
+In \href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuantumBounds/Designs/YangQubitHellinger/QubitHellinger.lean}{\texttt{QubitHellinger.lean}},
+\texttt{overlap\_moments} gives the qubit moments of $x^2,x^2z,x^2z^2,x^4$.
+For finite positively weighted exact qubit designs and unit kets,
+\texttt{qubit\_design\_hellinger} bounds $H^2$ below by both expressions
+in Corollary~\ref{qubit}. Their ordering follows from $\epsilon\le1$.
+Here \texttt{higher\_order\_guarantee} gives the linear bound for
+$k\ge3$, $t\ge2k-1$ with both probability sums equal to one.
+The qubit scalar bound with $c=1$ is \texttt{pointwise\_lower} in
+\href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/QuantumBounds/Designs/YangQubitHellinger/Scalar.lean}{\texttt{Scalar.lean}}.
+Theorem~\ref{main}, Proposition~\ref{four} and Corollaries~\ref{threshold}
+and~\ref{sharp} have written proofs.
+
+\begin{thebibliography}{9}
+\bibitem{yxz} Zhiyao Yang, Bowen Xiao and Huangjun Zhu,
+\emph{Sharp Uniform Fisher Information Bounds from Projective Designs},
+\href{https://arxiv.org/abs/2611.17288v1}{arXiv:2611.17288v1} (2026).
+\bibitem{ll} Wanqing Li and Jiaxin Liu,
+\emph{The exact information cost of randomized measurements in quantum metrology},
+\href{https://arxiv.org/abs/2611.00599v1}{arXiv:2611.00599v1} (2026).
+\bibitem{bor} S.~V. Borodachov, P.~G. Boyvalenkov, P.~D. Dragnev,
+D.~P. Hardin, E.~B. Saff and M.~M. Stoyanova,
+\emph{Bounds on energy and potentials of discrete measures on the sphere},
+\href{https://arxiv.org/abs/2412.07442v1}{arXiv:2412.07442v1} (2024).
+\bibitem{senge} Sebastian Senge,
+\emph{LAIF: Autoresearch for the Rest of Us},
+\href{https://arxiv.org/abs/2612.01141v1}{arXiv:2612.01141v1} (2026).
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
